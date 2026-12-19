@@ -164,7 +164,7 @@ function submit() {
   if (!name) return notify("Ismingizni kiriting.");
   if (phone.replace(/\D/g, "").length < 9) return notify("Telefon raqamini to'g'ri kiriting.");
   if (form.type === "delivery" && !address) return notify("Yetkazib berish manzilini kiriting.");
-  if (!tg || !tg.initData) return notify("Buyurtma berish faqat Telegram bot ichida ishlaydi. Botdagi «Menyu va buyurtma» tugmasi orqali oching.");
+  if (!tg || typeof tg.sendData !== "function" || tg.platform === "unknown") return notify("Buyurtma berish faqat Telegram bot ichida ishlaydi. Botdagi «Menyu va buyurtma» tugmasi orqali oching.");
 
   const payload = {
     type: form.type,
