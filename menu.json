@@ -1,0 +1,23 @@
+{
+  "name": "Fast Food",
+  "currency": "so'm",
+  "delivery_fee": 10000,
+  "categories": [
+    { "id": "burger", "name": "Burgerlar", "emoji": "🍔" },
+    { "id": "lavash", "name": "Lavash", "emoji": "🌯" },
+    { "id": "snack", "name": "Gazaklar", "emoji": "🍟" },
+    { "id": "drink", "name": "Ichimliklar", "emoji": "🥤" }
+  ],
+  "items": [
+    { "id": "b1", "category": "burger", "name": "Gamburger", "desc": "Mol go'shti kotleti, salat, pomidor, sous", "price": 25000 },
+    { "id": "b2", "category": "burger", "name": "Cheeseburger", "desc": "Kotlet, pishloq, bodring, sous", "price": 28000 },
+    { "id": "b3", "category": "burger", "name": "Double Burger", "desc": "Ikkita kotlet, ikki qavat pishloq", "price": 38000 },
+    { "id": "l1", "category": "lavash", "name": "Mini lavash", "desc": "Tovuq go'shti, salat, sous", "price": 22000 },
+    { "id": "l2", "category": "lavash", "name": "Pishloqli lavash", "desc": "Go'sht, pishloq, kartoshka fri, sous", "price": 27000 },
+    { "id": "s1", "category": "snack", "name": "Hot-dog", "desc": "Klassik hot-dog, sous", "price": 15000 },
+    { "id": "s2", "category": "snack", "name": "Kartoshka fri", "desc": "Qarsildoq, o'rtacha porsiya", "price": 14000 },
+    { "id": "d1", "category": "drink", "name": "Coca-Cola 0.5 l", "desc": "", "price": 8000 },
+    { "id": "d2", "category": "drink", "name": "Choy", "desc": "Qora yoki ko'k", "price": 5000 },
+    { "id": "d3", "category": "drink", "name": "Suv 0.5 l", "desc": "", "price": 4000 }
+  ]
+}
